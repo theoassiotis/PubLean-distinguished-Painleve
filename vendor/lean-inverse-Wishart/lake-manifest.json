@@ -111,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "lean-inverse-Wishart",
+  "name": "\u00ablean-inverse-Wishart\u00bb",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }

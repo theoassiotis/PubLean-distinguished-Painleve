@@ -77,7 +77,7 @@ def validate():
                 target = (root/p['dir']).resolve()
                 assert target.is_relative_to(ROOT/'vendor') and target.is_dir(), p
                 target_cfg = tomllib.loads((target/'lakefile.toml').read_text())
-                assert target_cfg['name'] == p['name'], p
+                assert target_cfg['name'] == p['name'].strip('«»'), p
         for req in config.get('require', []):
             p = by_name[req['name']]
             if 'path' in req:

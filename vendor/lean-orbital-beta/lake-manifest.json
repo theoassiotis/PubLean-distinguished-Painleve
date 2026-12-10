@@ -141,7 +141,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "lean-orbital-beta",
+  "name": "\u00ablean-orbital-beta\u00bb",
   "lakeDir": ".lake",
   "fixedToolchain": false
 }
