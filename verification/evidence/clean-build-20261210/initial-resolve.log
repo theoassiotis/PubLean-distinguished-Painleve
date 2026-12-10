@@ -1,0 +1,1 @@
+error: lake-manifest.json: packages: package entry: name: expected a `Name`, got '"lean-inverse-Wishart"'

@@ -1,0 +1,8 @@
+check	exit	elapsed_seconds
+source-check	0	21.24
+resolve	0	5.07
+build	0	4031.08
+solution-build	0	11.73
+check	0	4.98
+axiom-policy	0	0.05
+paper-check	0	5.11
