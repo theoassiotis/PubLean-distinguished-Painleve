@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "paper": "Theorem 1.2",
+      "declaration": "PainleveComparator.theorem1_2",
+      "signature": "theorem theorem1_2 (s : ℝ) (hs : -(1 / 2 : ℝ) < s) :\n    (∀ t : ℝ, (phi s hs t).im = 0 ∧ 0 < (phi s hs t).re) ∧\n    (∀ t : ℝ, t ≠ 0 → AnalyticAt ℝ (tau s hs) t ∧\n      (t * deriv (deriv (tau s hs)) t) ^ 2 =\n        -4 * t * deriv (tau s hs) t ^ 3 +\n        (4 * s ^ 2 + 4 * tau s hs t) * deriv (tau s hs) t ^ 2 +\n        t * deriv (tau s hs) t - tau s hs t) ∧\n    (0 < s → ContinuousAt (tau s hs) 0 ∧ tau s hs 0 = 0) ∧\n    (1 / 2 < s → HasDerivAt (tau s hs) 0 0)",
+      "signature_token_sha256": "57571e2f8f6225f4beff1b849d4337792663f6126e95cd89a600f26b0279379c",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.4",
+      "declaration": "PainleveComparator.theorem1_4",
+      "signature": "theorem theorem1_4 :\n    HasDensity (xLaw 0 zeroParameter_admissible).toMeasure cauchyDensity ∧\n    ∀ h : ℂ, -(1 / 2 : ℝ) < h.re ∧ h.re < 0 + 1 / 2 →\n      Integrable (fun x => absComplexPower x (2 * h))\n        (xLaw 0 zeroParameter_admissible).toMeasure ∧\n      complexJointMoment 0 zeroParameter_admissible h =\n        (2 : ℂ) ^ (-2 * h) / Complex.cos (Real.pi * h) ∧\n      ∀ N : ℕ, 0 < N →\n        Integrable (finiteJointIntegrand (N := N) 0 h) (JointMoments.unitaryHaar N) ∧\n        finiteJointMoment N 0 h / (N : ℂ) ^ (2 * h) =\n          complexJointMoment 0 zeroParameter_admissible h",
+      "signature_token_sha256": "5abe0ac778f74f20b2c4308f92f79b70295c108fe9243c625486d8bc3c34451b",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 1.5",
+      "declaration": "PainleveComparator.theorem1_5",
+      "signature": "theorem theorem1_5 :\n    HasDensity (xLaw ((1 : ℕ) : ℝ) (naturalParameter_admissible 1)).toMeasure densityOne ∧\n    ComplexMomentFormula 1 (fun h => hypergeometric [-2 * h] [2] 2) ∧\n    HasDensity (xLaw ((2 : ℕ) : ℝ) (naturalParameter_admissible 2)).toMeasure densityTwo ∧\n    ComplexMomentFormula 2 (fun h => hypergeometric [5 / 2, -2 * h] [5, 4] 8 / 12) ∧\n    ∀ s : ℕ, 0 < s →\n      (∀ x : ℝ, Summable (densitySeriesTerm s x)) ∧\n      HasDensity (xLaw (s : ℝ) (naturalParameter_admissible s)).toMeasure (densitySeries s) ∧\n      (∀ h ∈ momentStrip (s : ℝ), Summable (momentSeriesTerm s h)) ∧\n      ComplexMomentFormula s (momentNumerator s)",
+      "signature_token_sha256": "36f0bb72f00e80ffdf222e5709be9aab8c80928cb94584d22b340cd8fb120d5f",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Corollary 1.8",
+      "declaration": "PainleveComparator.corollary1_8",
+      "signature": "theorem corollary1_8 :\n    (∃! μ : ProbabilityMeasure JointMoments.Configuration, IsSinePointLaw μ) ∧\n    ∀ μ : ProbabilityMeasure JointMoments.Configuration, IsSinePointLaw μ →\n      (∀ᵐ C ∂μ.toMeasure, Tendsto C.cutoffSum atTop (𝓝 C.principalValue)) ∧\n      HasDensity (μ.map JointMoments.Configuration.principalValue).toMeasure cauchyDensity",
+      "signature_token_sha256": "9c985742d47949d91792acc2477b0541a94f9dfe7cd47286e66261fdab0efe8f",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    },
+    {
+      "paper": "Theorem 3.1",
+      "declaration": "PainleveComparator.theorem3_1",
+      "signature": "theorem theorem3_1 (ν : ℝ) (hν : -1 < ν) :\n    (∃ μ : ProbabilityMeasure InverseWishart.Omega, IsBesselInversePointLaw ν μ) ∧\n    ∀ μ : ProbabilityMeasure InverseWishart.Omega, IsBesselInversePointLaw ν μ →\n      (∀ᵐ ω ∂μ.toMeasure, Summable (InverseWishart.alphaPlus ω)) ∧\n      (∀ t : ℝ, 0 < t → AnalyticAt ℝ (besselSigma ν μ) t ∧\n        let f := besselSigma ν μ\n        (t * deriv (deriv f) t) ^ 2 =\n          4 * deriv f t ^ 2 * (f t - t * deriv f t) + 2 * ν * deriv f t + 1) ∧\n      (0 < ν → ContinuousWithinAt (besselSigma ν μ) (Ici 0) 0 ∧\n        besselSigma ν μ 0 = ν ^ 2 / 4) ∧\n      (1 < ν → HasDerivWithinAt (besselSigma ν μ) (-1 / ν) (Ici 0) 0)",
+      "signature_token_sha256": "9bd0f89838f9134bb457d66e5ea346444c6e467a32559808196d9f6399f80f22",
+      "proof_status": "proved",
+      "external_mathematical_hypotheses": []
+    }
+  ],
+  "defining_sources": [
+    "DistinguishedPainleve/HuaPickrell.lean",
+    "DistinguishedPainleve/Moments.lean",
+    "DistinguishedPainleve/Sine.lean",
+    "DistinguishedPainleve/Bessel.lean"
+  ]
+}

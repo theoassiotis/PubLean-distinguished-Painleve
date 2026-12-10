@@ -1,0 +1,17 @@
+{
+  "historical_date": "2026-12-06",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "historical_lean_manifest_sha256": "15bec69d38148028924b5c8cce2e49815acf88f1d65ed2119937001b5284e7b1",
+  "historical_comparator_config_sha256": "5652588b9fb4b43f9cf0d1ed19122b3cc924d0374960ba88e3ad6432ed524ac0",
+  "adaptations": [
+    "companion dependencies redirected to bundled local sources",
+    "checker source directory moved to comparators",
+    "comments edited with identical executable tokens",
+    "verification launchers adapted to local source integrity checks"
+  ],
+  "raw_evidence_sha256": {
+    "cloud-console.log": "bffcd68a2060f72667def6e3b448784c1cd4294abb776693d00b9cbece63555d",
+    "status.tsv": "ac5820c47174f1fa104574536b6f2ca39983c76295d2efa31d171b215d110a4b",
+    "solution-axioms.log": "acd5d0b50a53e25ae5b792a08fd136a679de933bfd65c89f4e8aee2b92bc54e3"
+  }
+}

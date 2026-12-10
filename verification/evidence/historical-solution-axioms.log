@@ -1,0 +1,6 @@
+'PainleveComparator.theorem1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PainleveComparator.theorem1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PainleveComparator.theorem1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PainleveComparator.corollary1_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PainleveComparator.theorem3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0

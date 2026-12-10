@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper when using this formalisation."
+title: "On a distinguished family of random variables and Painlevé equations — Lean formalisation"
+type: software
+license: Apache-2.0
+authors:
+  - family-names: Assiotis
+    given-names: Theodoros
+  - family-names: Bedert
+    given-names: Benjamin
+  - family-names: Gunes
+    given-names: Mustafa Alper
+  - family-names: Soor
+    given-names: Arun
+preferred-citation:
+  type: article
+  title: "On a distinguished family of random variables and Painlevé equations"
+  authors:
+    - family-names: Assiotis
+      given-names: Theodoros
+    - family-names: Bedert
+      given-names: Benjamin
+    - family-names: Gunes
+      given-names: Mustafa Alper
+    - family-names: Soor
+      given-names: Arun
+  year: 2021
+  url: "https://arxiv.org/abs/2009.04760v3"

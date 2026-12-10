@@ -1,0 +1,238 @@
+DistinguishedPainleve.Theorem1_2 : Prop
+DistinguishedPainleve.Theorem1_4 : Prop
+DistinguishedPainleve.Theorem1_5 : Prop
+DistinguishedPainleve.Corollary1_8 : Prop
+DistinguishedPainleve.Theorem3_1 : Prop
+'DistinguishedPainleve.Theorem1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.Theorem1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.Theorem1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.Corollary1_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.Theorem3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.xLaw_configuration_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.tendsto_finiteTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.phi_eq_charFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.phi_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.norm_finitePhi_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.phi_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.phi_im_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.tendsto_finitePhi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finitePainleve_rescale_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finiteBessel_rescale_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.besselPainleve_shift_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.laguerreHardEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.inverseLaguerreHardEdge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.inverseLaguerre_smallParticles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointMoments.huaPickrellFiniteLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointMoments.huaPickrellKernel_eq_qiu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointMoments.theorem2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointMoments.proposition2_7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointMoments.normalizedTrace_moment_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointMoments.normalizedTrace_uniform_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointMoments.normalizedTraceCharacteristic_eq_hankel_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JointMoments.sigmaPainleveIII_of_scaled_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseWishart.laguerreEigenvalueLaw_map_reciprocalReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InverseWishart.inverseWishart_recovered_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.integral_quadraticBeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CauchyMoments.integral_inverseGamma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.winnEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.proposition2_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finiteIntegralRepresentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.integral_laguerreRealIntegrand_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.integral_laguerreRealIntegrand_eq_hankel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.rightHalfPlane_normalFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.proposition2_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.phi_real_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.tendsto_iteratedDeriv_finiteTau_of_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.tendsto_iteratedDeriv_finitePhi_of_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.tendsto_iteratedDeriv_finiteTau_of_moment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.tau_continuousAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.tau_hasDerivAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.proposition2_1_of_proposition2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.theorem1_2_of_proposition2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.analyticOnNhd_iteratedDeriv_deformedLaguerreComplexHankel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.deformedLaguerreHankel_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.proposition2_3_of_positiveAlpha' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.deformedLaguerrePolynomial_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.deformedLaguerre_christoffelDarboux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.deformedLaguerrePairing_spatial_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.deformedLaguerreAuxiliaryA_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.deformedLaguerreAuxiliaryB_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.orthogonalLadder_sumRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.deformedLaguerre_sigma_of_ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.deformedLaguerreSigma_eq_sum_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.hasDerivAt_deformedLaguerreBeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.deformedLaguerreRecurrenceAlpha_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.hasDerivAt_deformedLaguerreSubleadingCoeff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.actualDeformedLaguerreSigmaDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.theorem1_2_of_actual_sumRule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.deformedLaguerre_firstCompatibility_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.deformedLaguerre_firstCompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.actualDeformedLaguerreLadderSumRule_of_secondCompatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.theorem1_2_of_secondCompatibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.actualDeformedLaguerreSecondCompatibility' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.proposition2_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.proposition2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.theorem1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finiteTraceLaw_zero_parameter_eq_xLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.xLaw_zero_hasDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.complexJointMoment_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finiteJointMoment_zero_eq_normalizedTraceMoment' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.theorem1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.sineKernelReciprocalGauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.IsSinePointLaw.isHuaPickrellPointLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.isSinePointLaw_of_isHuaPickrellPointLaw_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.mem_sinePointsInWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.sum_sinePointsInWindow_inv_eq_cutoffSum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.corollary1_8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.deformedLaguerreHankel_eq_confluent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.eval_monicLaguerrePolynomial_eq_classical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.taylor_classicalLaguerre' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.det_laguerreClassicalConfluentMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.det_laguerrePaperMatrix_eq_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finitePhi_eq_laguerrePaperMatrix_ratio' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.tendsto_scaledLaguerreDifference_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.det_modifiedBesselSeries_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.proposition2_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.tendsto_deriv_log_finitePhi_integer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.integral_integer_phi_halfLine_eq_square' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.modifiedBesselDet_eq_tsum_densityCoefficient' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.two_mul_integer_phi_halfLine_of_proposition2_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.integer_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.densitySeries_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.analyticOnNhd_complexJointMoment_of_bounded_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.complexMomentFormula_of_bounded_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.summable_momentSeriesTerm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.analyticOnNhd_momentNumerator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.exists_besselInversePointLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.isInverseBesselAt_eight_of_isBesselInversePointLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.isBesselInversePointLaw_orderedLaw_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.ae_summable_alphaPlus_of_isBesselInversePointLaw' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.integral_four_besselPointSum_eq_besselBoundary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.laguerreInverseMeanLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.integral_laguerreEigenvalueLaw_prod_eq_hankel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.proposition3_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.tendsto_iteratedDeriv_scaledLogDerivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.tendsto_iteratedDeriv_finiteBesselXi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.analyticAt_besselSigma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.besselPainleveIII_of_proposition3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finitePhi_eq_laguerrePaperMatrix_gamma' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.scaled_modifiedBesselSeries_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.cos_mul_factorial_mul_integral_mellinResolventTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.summable_integral_norm_densityMellinTerm' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.momentCosine_mul_complexJointMoment_of_proposition2_6' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.integer_complexMomentFormula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.integer_density_and_complexMomentFormula' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.densitySeries_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.densitySeries_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.momentNumerator_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.momentNumerator_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.theorem1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finiteBesselLaplace_eq_singularLaguerreHankel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.proposition3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.inverseLaguerreDiagonalLaw_map_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.inverseLaguerreDiagonalLaw_map_eval_eq_inverseGammaDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.inverseLaguerreDiagonalLaw_map_sum_eq_laguerre' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.inverseLaguerre_one_absRpow_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finiteLaguerreInverseMean_rpow_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finiteLaguerreInverseMean_rpow_uniform_tails' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.tendsto_finiteLaguerreInverseMean_rpow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.integral_finiteLaguerreInverseMean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.integral_four_besselPointSum_eq_one_div_of_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.integrable_finiteLaguerreInverseMean_sq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.integrable_four_besselPointSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.tendsto_iteratedDeriv_finiteBesselLaplace' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.finiteLaguerreInverseMean_measure_lt_one_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.finiteBesselLaplace_lower_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.besselLaplace_lower_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.nonnegativeLaplace_scaledLogDerivative_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.besselSigma_endpoint_of_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.besselSigma_continuousWithinAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.besselSigma_hasDerivWithinAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.finiteBesselXi_continuousWithinAt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.finiteBesselXi_hasDerivWithinAt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.tendsto_finiteBesselXi_of_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DistinguishedPainleve.tendsto_derivWithin_finiteBesselXi_of_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DistinguishedPainleve.theorem3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0

@@ -1,0 +1,22 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PainleveComparator.theorem1_2",
+    "PainleveComparator.theorem1_4",
+    "PainleveComparator.theorem1_5",
+    "PainleveComparator.corollary1_8",
+    "PainleveComparator.theorem3_1"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "external_kernels": {
+    "nanoda": [
+      "nanoda_bin"
+    ]
+  }
+}

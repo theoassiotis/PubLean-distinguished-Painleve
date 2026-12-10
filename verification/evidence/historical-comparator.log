@@ -1,0 +1,19 @@
+Historical console excerpt. Ordered diagnostic and successful runs.
+bwrap: Can't create file /run/user: Read-only file system
+error: Child exited with 1
+Exit status: 1
+Build completed successfully (6043 jobs).
+Exit status: 0
+Exit status: 0
+Build completed successfully (5712 jobs).
+Build completed successfully (6043 jobs).
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+Exit status: 0
+Build completed successfully (6043 jobs).
+Exit status: 0
+Build completed successfully (6043 jobs).
+Exit status: 0
